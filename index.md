@@ -1,1 +1,12 @@
-This is demo GITHUB
+__This is demo GITHUB__
+
+
+_This is my Favourite FOOD_
+
+[img]: 
+![GOOD FOOD][img]
+
+<U>There is Secret Message in the link</U>
+
+[link]: ./Additional.md
+[CLICK HERE!!!!][link]

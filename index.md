@@ -1,7 +1,7 @@
 __This is demo GITHUB__
 
 
-_This is my Favourite FOOD_
+_This is my SPIRIT ANIMAL_
 
 [img]: ./s-l1200.jpg
 ![GOOD FOOD][img]
